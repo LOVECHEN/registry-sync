@@ -62,7 +62,6 @@ lovechen/nginx_fileserver
 lovechen/office-preview
 lovechen/one-api
 lovechen/one-api-1
-lovechen/one-api-2
 lovechen/onlyoffice-communityserver
 lovechen/onlyoffice-documentserver
 lovechen/onlyoffice-documentserver-ee
