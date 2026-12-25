@@ -3,6 +3,7 @@ lovechen/agent-network
 lovechen/alpine-glibc
 lovechen/ansible-tower
 lovechen/artifactory-pro
+lovechen/backtrace
 lovechen/baota
 lovechen/baseimage-alpine
 lovechen/centos-ssh
